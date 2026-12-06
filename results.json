@@ -1,0 +1,104 @@
+{
+  "capacities_mb": [
+    1500.0,
+    3000.0
+  ],
+  "policies": {
+    "idle-timeout": {
+      "idle_s": 10.0
+    },
+    "hotspot-guard": {
+      "protect_s": 15.0
+    }
+  },
+  "results": {
+    "capacity_1500": {
+      "idle-timeout": {
+        "fg_arrived": 1778,
+        "fg_completed": 1668,
+        "fg_timeouts": 110,
+        "fg_to_queued": 77,
+        "fg_to_running": 33,
+        "fg_timeout_rate": 0.06186726659167604,
+        "fg_wait_p50": 0.0,
+        "fg_wait_p95": 1.67999999999995,
+        "cold_starts": 770,
+        "bg_jobs_done": 34,
+        "bg_jobs_total": 34,
+        "bg_phase_progress": 1.0,
+        "bg_preempted": 42,
+        "reclaims_started": 831,
+        "reclaims_done": 770,
+        "reclaims_aborted": 61,
+        "wrong_reclaims": 737,
+        "avg_mem_mb": 1235.2470495000007,
+        "avg_held_mb": 872.2324403333324
+      },
+      "hotspot-guard": {
+        "fg_arrived": 1778,
+        "fg_completed": 1674,
+        "fg_timeouts": 104,
+        "fg_to_queued": 78,
+        "fg_to_running": 26,
+        "fg_timeout_rate": 0.05849268841394826,
+        "fg_wait_p50": 0.0,
+        "fg_wait_p95": 1.6169999999999973,
+        "cold_starts": 735,
+        "bg_jobs_done": 34,
+        "bg_jobs_total": 34,
+        "bg_phase_progress": 1.0,
+        "bg_preempted": 50,
+        "reclaims_started": 802,
+        "reclaims_done": 729,
+        "reclaims_aborted": 73,
+        "wrong_reclaims": 703,
+        "avg_mem_mb": 1220.8641703333346,
+        "avg_held_mb": 867.3328145000012
+      }
+    },
+    "capacity_3000": {
+      "idle-timeout": {
+        "fg_arrived": 1778,
+        "fg_completed": 1742,
+        "fg_timeouts": 36,
+        "fg_to_queued": 17,
+        "fg_to_running": 19,
+        "fg_timeout_rate": 0.020247469066366704,
+        "fg_wait_p50": 0.0,
+        "fg_wait_p95": 1.3199999999999932,
+        "cold_starts": 260,
+        "bg_jobs_done": 34,
+        "bg_jobs_total": 34,
+        "bg_phase_progress": 1.0,
+        "bg_preempted": 20,
+        "reclaims_started": 272,
+        "reclaims_done": 260,
+        "reclaims_aborted": 12,
+        "wrong_reclaims": 215,
+        "avg_mem_mb": 1941.3301299999973,
+        "avg_held_mb": 1753.1356054999994
+      },
+      "hotspot-guard": {
+        "fg_arrived": 1778,
+        "fg_completed": 1771,
+        "fg_timeouts": 7,
+        "fg_to_queued": 3,
+        "fg_to_running": 4,
+        "fg_timeout_rate": 0.003937007874015748,
+        "fg_wait_p50": 0.0,
+        "fg_wait_p95": 0.0,
+        "cold_starts": 66,
+        "bg_jobs_done": 34,
+        "bg_jobs_total": 34,
+        "bg_phase_progress": 1.0,
+        "bg_preempted": 6,
+        "reclaims_started": 52,
+        "reclaims_done": 52,
+        "reclaims_aborted": 0,
+        "wrong_reclaims": 33,
+        "avg_mem_mb": 2472.4942874999997,
+        "avg_held_mb": 2359.82527583334
+      }
+    }
+  }
+}

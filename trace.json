@@ -1,0 +1,12975 @@
+{
+ "seed": 7,
+ "duration": 600.0,
+ "apps": {
+  "app00": {
+   "memory_mb": 178.3,
+   "load_s": 1.01,
+   "teardown_s": 0.63
+  },
+  "app01": {
+   "memory_mb": 133.0,
+   "load_s": 1.55,
+   "teardown_s": 0.48
+  },
+  "app02": {
+   "memory_mb": 130.4,
+   "load_s": 1.51,
+   "teardown_s": 0.32
+  },
+  "app03": {
+   "memory_mb": 198.1,
+   "load_s": 0.9,
+   "teardown_s": 0.35
+  },
+  "app04": {
+   "memory_mb": 196.4,
+   "load_s": 1.96,
+   "teardown_s": 0.36
+  },
+  "app05": {
+   "memory_mb": 160.2,
+   "load_s": 1.68,
+   "teardown_s": 0.77
+  },
+  "app06": {
+   "memory_mb": 223.9,
+   "load_s": 1.36,
+   "teardown_s": 0.79
+  },
+  "app07": {
+   "memory_mb": 128.4,
+   "load_s": 2.0,
+   "teardown_s": 0.44
+  },
+  "app08": {
+   "memory_mb": 146.0,
+   "load_s": 0.96,
+   "teardown_s": 0.45
+  },
+  "app09": {
+   "memory_mb": 266.9,
+   "load_s": 1.05,
+   "teardown_s": 0.59
+  },
+  "app10": {
+   "memory_mb": 235.0,
+   "load_s": 1.32,
+   "teardown_s": 0.57
+  },
+  "app11": {
+   "memory_mb": 131.3,
+   "load_s": 0.88,
+   "teardown_s": 0.4
+  }
+ },
+ "events": [
+  {
+   "t": 0.4,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.057,
+   "cap": 2.0
+  },
+  {
+   "t": 1.094,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 1.207,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 1.679,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 1.902,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 2.186,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.046,
+   "cap": 2.0
+  },
+  {
+   "t": 2.312,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.057,
+   "cap": 2.0
+  },
+  {
+   "t": 2.515,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 3.48,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 3.883,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 5.0,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    1.1,
+    0.95,
+    0.45,
+    1.12,
+    0.55,
+    0.4,
+    0.73
+   ]
+  },
+  {
+   "t": 5.541,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 5.909,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 6.116,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 6.603,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 6.698,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 6.897,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 7.613,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 7.792,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 8.51,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 8.598,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 8.82,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 9.001,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 9.279,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 9.6,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.056,
+   "cap": 2.0
+  },
+  {
+   "t": 9.618,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 10.151,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.03,
+   "cap": 2.0
+  },
+  {
+   "t": 10.321,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 10.344,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 10.403,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 10.458,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 10.608,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 10.662,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 10.804,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 12.463,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.131,
+   "cap": 2.0
+  },
+  {
+   "t": 12.683,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 12.786,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 12.845,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.125,
+   "cap": 2.0
+  },
+  {
+   "t": 12.898,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 12.907,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.149,
+   "cap": 2.0
+  },
+  {
+   "t": 13.304,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 13.456,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 13.959,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 14.043,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.148,
+   "cap": 2.0
+  },
+  {
+   "t": 14.59,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 15.039,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 15.049,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 15.158,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.063,
+   "cap": 2.0
+  },
+  {
+   "t": 15.356,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 16.831,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 16.917,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 16.993,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.137,
+   "cap": 2.0
+  },
+  {
+   "t": 17.211,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.056,
+   "cap": 2.0
+  },
+  {
+   "t": 17.747,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 18.255,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.034,
+   "cap": 2.0
+  },
+  {
+   "t": 18.471,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 19.009,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 19.177,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.136,
+   "cap": 2.0
+  },
+  {
+   "t": 19.239,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 19.294,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 19.878,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 20.235,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 20.24,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 20.589,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 21.274,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 21.353,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 21.647,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 21.828,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 22.032,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 22.644,
+   "kind": "bg",
+   "app": "app05",
+   "phases": [
+    0.81,
+    1.19,
+    0.54,
+    0.81,
+    0.79,
+    0.7
+   ]
+  },
+  {
+   "t": 22.815,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 23.068,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 23.074,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 23.609,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 23.823,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 24.066,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 24.578,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 24.686,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 24.922,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 25.117,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.024,
+   "cap": 2.0
+  },
+  {
+   "t": 25.352,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 25.606,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 26.552,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.141,
+   "cap": 2.0
+  },
+  {
+   "t": 26.652,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.04,
+   "cap": 2.0
+  },
+  {
+   "t": 27.609,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 27.803,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 27.895,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 28.653,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.044,
+   "cap": 2.0
+  },
+  {
+   "t": 29.073,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.129,
+   "cap": 2.0
+  },
+  {
+   "t": 30.215,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.139,
+   "cap": 2.0
+  },
+  {
+   "t": 31.231,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 31.826,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 32.015,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 32.142,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 32.149,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 32.283,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 32.523,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.143,
+   "cap": 2.0
+  },
+  {
+   "t": 33.711,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 33.814,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 33.86,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 34.668,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 35.506,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 35.908,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.133,
+   "cap": 2.0
+  },
+  {
+   "t": 36.093,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 37.022,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 37.668,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 38.33,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.07,
+   "cap": 2.0
+  },
+  {
+   "t": 39.201,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 39.247,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 39.306,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 39.381,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 39.495,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.138,
+   "cap": 2.0
+  },
+  {
+   "t": 39.56,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 39.566,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 39.833,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.021,
+   "cap": 2.0
+  },
+  {
+   "t": 39.87,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 40.059,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 40.294,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 41.642,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 41.978,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 42.121,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 42.571,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 42.63,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 43.0,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.039,
+   "cap": 2.0
+  },
+  {
+   "t": 43.093,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 43.29,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 43.534,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    0.69,
+    0.67,
+    0.89,
+    0.85,
+    0.63,
+    0.47,
+    1.16
+   ]
+  },
+  {
+   "t": 44.378,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 45.502,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 45.649,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 45.882,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 46.116,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 46.286,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 46.293,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 46.545,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 46.902,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 47.033,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 47.087,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 47.688,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 48.017,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 48.265,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 48.865,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.108,
+   "cap": 2.0
+  },
+  {
+   "t": 49.61,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 50.004,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 50.153,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 50.755,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 51.136,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.06,
+   "cap": 2.0
+  },
+  {
+   "t": 51.137,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 51.392,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 51.415,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 51.518,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 51.594,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.125,
+   "cap": 2.0
+  },
+  {
+   "t": 51.755,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 52.139,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.058,
+   "cap": 2.0
+  },
+  {
+   "t": 52.166,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 52.263,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 52.267,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.127,
+   "cap": 2.0
+  },
+  {
+   "t": 52.372,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 52.486,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.048,
+   "cap": 2.0
+  },
+  {
+   "t": 52.695,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.137,
+   "cap": 2.0
+  },
+  {
+   "t": 52.769,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.133,
+   "cap": 2.0
+  },
+  {
+   "t": 53.686,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.036,
+   "cap": 2.0
+  },
+  {
+   "t": 54.835,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 54.939,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 55.229,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 55.477,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.127,
+   "cap": 2.0
+  },
+  {
+   "t": 55.714,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.131,
+   "cap": 2.0
+  },
+  {
+   "t": 56.119,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 56.127,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 56.353,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 56.493,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 57.105,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 57.147,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.033,
+   "cap": 2.0
+  },
+  {
+   "t": 57.563,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 57.73,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 58.026,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 58.043,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 58.643,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 58.746,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 58.816,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.15,
+   "cap": 2.0
+  },
+  {
+   "t": 59.373,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 60.188,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.044,
+   "cap": 2.0
+  },
+  {
+   "t": 60.205,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 60.405,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 60.422,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 60.467,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 60.489,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    1.19,
+    0.91,
+    0.51,
+    0.94,
+    0.49,
+    0.53,
+    0.42,
+    1.12,
+    0.58
+   ]
+  },
+  {
+   "t": 60.915,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 61.016,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 61.183,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 61.241,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 61.324,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.07,
+   "cap": 2.0
+  },
+  {
+   "t": 63.207,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 63.239,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 63.27,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 63.998,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.129,
+   "cap": 2.0
+  },
+  {
+   "t": 64.175,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 64.313,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 64.421,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 64.752,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 64.834,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 65.03,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 65.66,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 66.072,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 66.286,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 67.157,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 67.802,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 67.858,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 68.24,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 68.722,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.047,
+   "cap": 2.0
+  },
+  {
+   "t": 68.99,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 69.831,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 69.952,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 70.352,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.133,
+   "cap": 2.0
+  },
+  {
+   "t": 70.376,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 70.46,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 70.464,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 70.809,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 71.024,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 71.43,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.166,
+   "cap": 2.0
+  },
+  {
+   "t": 71.437,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 71.537,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 72.401,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.117,
+   "cap": 2.0
+  },
+  {
+   "t": 72.583,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 72.656,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 72.733,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 72.857,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 73.334,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 74.345,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 74.518,
+   "kind": "bg",
+   "app": "app10",
+   "phases": [
+    0.93,
+    0.76,
+    0.72,
+    0.59,
+    1.03
+   ]
+  },
+  {
+   "t": 74.525,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 75.516,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 76.734,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 76.751,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.04,
+   "cap": 2.0
+  },
+  {
+   "t": 77.468,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 79.469,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 80.385,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 80.396,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 80.53,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 80.531,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.045,
+   "cap": 2.0
+  },
+  {
+   "t": 80.575,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.15,
+   "cap": 2.0
+  },
+  {
+   "t": 80.653,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 80.842,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.04,
+   "cap": 2.0
+  },
+  {
+   "t": 81.055,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 81.206,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 81.217,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 81.23,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.043,
+   "cap": 2.0
+  },
+  {
+   "t": 81.252,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 82.015,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.14,
+   "cap": 2.0
+  },
+  {
+   "t": 82.121,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 82.541,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 82.648,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 82.983,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.023,
+   "cap": 2.0
+  },
+  {
+   "t": 82.992,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 84.017,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 84.114,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.021,
+   "cap": 2.0
+  },
+  {
+   "t": 84.181,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 84.628,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 84.761,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 84.91,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 85.376,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 85.399,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 86.707,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 88.176,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 88.406,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 88.604,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 88.978,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 89.603,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 89.719,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 89.875,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 89.969,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 90.687,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 92.177,
+   "kind": "bg",
+   "app": "app04",
+   "phases": [
+    1.05,
+    0.45,
+    0.7,
+    1.11,
+    0.66,
+    0.72
+   ]
+  },
+  {
+   "t": 92.316,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.117,
+   "cap": 2.0
+  },
+  {
+   "t": 92.404,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.037,
+   "cap": 2.0
+  },
+  {
+   "t": 92.44,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 93.01,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 93.125,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 93.195,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.03,
+   "cap": 2.0
+  },
+  {
+   "t": 93.351,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 93.549,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 93.587,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 93.909,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 93.985,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 94.29,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 94.422,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 94.491,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 94.755,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.141,
+   "cap": 2.0
+  },
+  {
+   "t": 94.791,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 94.823,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 95.219,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 96.24,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 96.518,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.038,
+   "cap": 2.0
+  },
+  {
+   "t": 98.415,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 98.488,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 99.261,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 99.833,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 99.892,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 100.16,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 100.484,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 100.718,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 101.584,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 101.809,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 101.854,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 103.091,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.155,
+   "cap": 2.0
+  },
+  {
+   "t": 103.254,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 103.577,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 103.661,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.135,
+   "cap": 2.0
+  },
+  {
+   "t": 104.285,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 104.456,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 104.617,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 105.375,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.138,
+   "cap": 2.0
+  },
+  {
+   "t": 105.651,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.146,
+   "cap": 2.0
+  },
+  {
+   "t": 105.693,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 105.959,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 106.25,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 106.514,
+   "kind": "bg",
+   "app": "app00",
+   "phases": [
+    0.83,
+    0.45,
+    0.54,
+    0.55,
+    1.05
+   ]
+  },
+  {
+   "t": 106.609,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 106.93,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 107.02,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 107.085,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.057,
+   "cap": 2.0
+  },
+  {
+   "t": 107.123,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 107.318,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 107.332,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 107.833,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 107.851,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.037,
+   "cap": 2.0
+  },
+  {
+   "t": 107.9,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.141,
+   "cap": 2.0
+  },
+  {
+   "t": 109.751,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 111.085,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 112.131,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.117,
+   "cap": 2.0
+  },
+  {
+   "t": 113.02,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.136,
+   "cap": 2.0
+  },
+  {
+   "t": 113.165,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.125,
+   "cap": 2.0
+  },
+  {
+   "t": 113.272,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.144,
+   "cap": 2.0
+  },
+  {
+   "t": 113.323,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.108,
+   "cap": 2.0
+  },
+  {
+   "t": 113.425,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 113.553,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 114.472,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 115.224,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 115.476,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 115.625,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 116.339,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 117.991,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.048,
+   "cap": 2.0
+  },
+  {
+   "t": 118.093,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 118.38,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 118.445,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.058,
+   "cap": 2.0
+  },
+  {
+   "t": 118.462,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 119.841,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.133,
+   "cap": 2.0
+  },
+  {
+   "t": 120.204,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 120.258,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 120.447,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 120.533,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 120.54,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 120.688,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 120.98,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 121.194,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 122.114,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 122.453,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 122.961,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 123.306,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 123.45,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.024,
+   "cap": 2.0
+  },
+  {
+   "t": 123.89,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 124.528,
+   "kind": "bg",
+   "app": "app09",
+   "phases": [
+    0.93,
+    1.1,
+    0.63,
+    0.83,
+    0.97
+   ]
+  },
+  {
+   "t": 124.67,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.06,
+   "cap": 2.0
+  },
+  {
+   "t": 124.76,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 125.263,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.022,
+   "cap": 2.0
+  },
+  {
+   "t": 125.315,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 125.627,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 125.691,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.047,
+   "cap": 2.0
+  },
+  {
+   "t": 125.81,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 126.229,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.056,
+   "cap": 2.0
+  },
+  {
+   "t": 126.849,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.042,
+   "cap": 2.0
+  },
+  {
+   "t": 127.05,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 127.087,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 127.548,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 128.171,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 128.361,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.128,
+   "cap": 2.0
+  },
+  {
+   "t": 128.608,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.041,
+   "cap": 2.0
+  },
+  {
+   "t": 128.69,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.029,
+   "cap": 2.0
+  },
+  {
+   "t": 128.695,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 129.66,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.139,
+   "cap": 2.0
+  },
+  {
+   "t": 129.792,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 130.586,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 130.979,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 131.589,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 132.239,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 132.362,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.052,
+   "cap": 2.0
+  },
+  {
+   "t": 132.686,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 132.695,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 133.577,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 133.591,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 133.926,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 134.224,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 134.791,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 135.465,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 136.428,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 136.44,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 136.997,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 137.11,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.052,
+   "cap": 2.0
+  },
+  {
+   "t": 137.144,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 137.328,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 137.427,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 137.556,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 137.789,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 137.967,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 138.461,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 138.542,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 138.574,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 138.649,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 139.92,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 140.451,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 140.678,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 141.638,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.07,
+   "cap": 2.0
+  },
+  {
+   "t": 141.719,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 142.056,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 142.573,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 142.72,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 142.887,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.144,
+   "cap": 2.0
+  },
+  {
+   "t": 142.895,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 142.997,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 143.715,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 143.921,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 144.268,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.04,
+   "cap": 2.0
+  },
+  {
+   "t": 144.39,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    0.65,
+    0.94,
+    0.84,
+    0.89,
+    1.02,
+    0.86
+   ]
+  },
+  {
+   "t": 144.399,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 144.851,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 145.043,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 145.25,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 145.341,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 145.959,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.134,
+   "cap": 2.0
+  },
+  {
+   "t": 146.016,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 146.074,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 146.144,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 147.238,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 147.399,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 147.59,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.043,
+   "cap": 2.0
+  },
+  {
+   "t": 147.928,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 147.94,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 148.462,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.048,
+   "cap": 2.0
+  },
+  {
+   "t": 148.669,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 148.978,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 149.165,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.025,
+   "cap": 2.0
+  },
+  {
+   "t": 149.626,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 150.333,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.138,
+   "cap": 2.0
+  },
+  {
+   "t": 150.734,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 150.936,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 151.266,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.044,
+   "cap": 2.0
+  },
+  {
+   "t": 151.682,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 151.778,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.05,
+   "cap": 2.0
+  },
+  {
+   "t": 151.953,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 152.841,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 153.005,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.047,
+   "cap": 2.0
+  },
+  {
+   "t": 154.229,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 154.737,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 154.981,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.057,
+   "cap": 2.0
+  },
+  {
+   "t": 155.402,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 155.742,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 156.727,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 157.112,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 158.5,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 158.519,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 158.7,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 159.1,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 159.551,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 159.8,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 159.88,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 160.167,
+   "kind": "bg",
+   "app": "app11",
+   "phases": [
+    0.85,
+    1.0,
+    0.69,
+    0.76,
+    1.18,
+    1.06
+   ]
+  },
+  {
+   "t": 160.379,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 160.654,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 161.761,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 162.326,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.048,
+   "cap": 2.0
+  },
+  {
+   "t": 162.442,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 162.588,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 162.692,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 162.76,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 163.187,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 163.404,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 163.743,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.045,
+   "cap": 2.0
+  },
+  {
+   "t": 164.385,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.142,
+   "cap": 2.0
+  },
+  {
+   "t": 164.971,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 165.565,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 165.57,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 165.666,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 165.717,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 165.772,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.063,
+   "cap": 2.0
+  },
+  {
+   "t": 166.295,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 166.802,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 167.55,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 167.943,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 168.395,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 168.497,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 168.547,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 168.599,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 168.829,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 169.441,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 169.717,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 169.898,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 169.924,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 170.237,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 171.131,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 171.352,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 171.364,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 172.023,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 172.237,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 172.428,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.07,
+   "cap": 2.0
+  },
+  {
+   "t": 172.697,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 172.869,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.144,
+   "cap": 2.0
+  },
+  {
+   "t": 172.975,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.133,
+   "cap": 2.0
+  },
+  {
+   "t": 173.498,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 173.626,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 174.137,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 174.564,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 174.683,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 174.754,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.056,
+   "cap": 2.0
+  },
+  {
+   "t": 175.272,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 175.588,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.058,
+   "cap": 2.0
+  },
+  {
+   "t": 175.89,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.057,
+   "cap": 2.0
+  },
+  {
+   "t": 175.97,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.041,
+   "cap": 2.0
+  },
+  {
+   "t": 176.005,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 176.018,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.128,
+   "cap": 2.0
+  },
+  {
+   "t": 176.171,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 176.686,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 176.869,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 177.056,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 177.336,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 177.378,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.03,
+   "cap": 2.0
+  },
+  {
+   "t": 177.575,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 177.738,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.168,
+   "cap": 2.0
+  },
+  {
+   "t": 177.953,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.058,
+   "cap": 2.0
+  },
+  {
+   "t": 177.989,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 177.994,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 178.378,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 179.057,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 179.063,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 179.132,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.139,
+   "cap": 2.0
+  },
+  {
+   "t": 179.39,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    0.9,
+    0.87,
+    0.95,
+    0.81,
+    0.52,
+    1.05,
+    0.46,
+    1.12
+   ]
+  },
+  {
+   "t": 179.628,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 179.657,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.052,
+   "cap": 2.0
+  },
+  {
+   "t": 180.069,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 181.18,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 181.184,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.058,
+   "cap": 2.0
+  },
+  {
+   "t": 181.212,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.045,
+   "cap": 2.0
+  },
+  {
+   "t": 181.647,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 181.668,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.063,
+   "cap": 2.0
+  },
+  {
+   "t": 181.953,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 182.485,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 182.83,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 183.345,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 183.856,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 185.072,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 185.658,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.025,
+   "cap": 2.0
+  },
+  {
+   "t": 186.251,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.039,
+   "cap": 2.0
+  },
+  {
+   "t": 186.374,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 186.759,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 187.514,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 187.616,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 187.91,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 188.507,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 189.18,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 189.728,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.148,
+   "cap": 2.0
+  },
+  {
+   "t": 190.545,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 191.077,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 191.54,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 191.917,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.131,
+   "cap": 2.0
+  },
+  {
+   "t": 191.994,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 192.2,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.037,
+   "cap": 2.0
+  },
+  {
+   "t": 192.747,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 193.505,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.129,
+   "cap": 2.0
+  },
+  {
+   "t": 193.751,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 193.822,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 194.224,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 194.467,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 194.482,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 194.816,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 194.873,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.07,
+   "cap": 2.0
+  },
+  {
+   "t": 194.88,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 196.428,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 196.53,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 196.715,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 197.818,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.035,
+   "cap": 2.0
+  },
+  {
+   "t": 197.831,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 197.848,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 198.53,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.152,
+   "cap": 2.0
+  },
+  {
+   "t": 198.552,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 198.721,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 198.998,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 200.042,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 200.1,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 200.986,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    1.11,
+    0.75,
+    1.06,
+    0.95,
+    0.83,
+    1.09,
+    0.56,
+    1.12
+   ]
+  },
+  {
+   "t": 201.698,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 201.843,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 202.626,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.14,
+   "cap": 2.0
+  },
+  {
+   "t": 203.038,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 204.448,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 205.382,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 205.5,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 205.631,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 205.675,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 205.726,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 205.731,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 206.606,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 207.512,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 207.71,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 208.59,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 208.729,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.066,
+   "cap": 2.0
+  },
+  {
+   "t": 208.945,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 208.965,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 209.233,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 209.41,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 209.516,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 209.741,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 210.519,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 211.27,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 211.349,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 211.424,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 212.995,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 213.109,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 213.129,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 213.134,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.17,
+   "cap": 2.0
+  },
+  {
+   "t": 213.273,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.147,
+   "cap": 2.0
+  },
+  {
+   "t": 213.523,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 213.713,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 213.763,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.128,
+   "cap": 2.0
+  },
+  {
+   "t": 214.253,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 214.284,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 214.512,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 214.922,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 215.213,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.135,
+   "cap": 2.0
+  },
+  {
+   "t": 215.388,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 215.407,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 216.073,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.14,
+   "cap": 2.0
+  },
+  {
+   "t": 216.079,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.03,
+   "cap": 2.0
+  },
+  {
+   "t": 216.182,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 216.776,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 217.077,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 217.321,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 217.697,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    0.7,
+    1.13,
+    0.42,
+    0.98,
+    0.44,
+    0.96
+   ]
+  },
+  {
+   "t": 217.739,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 218.408,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 218.872,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 219.559,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 219.811,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 219.818,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 219.854,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 220.421,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.128,
+   "cap": 2.0
+  },
+  {
+   "t": 220.493,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 220.798,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.044,
+   "cap": 2.0
+  },
+  {
+   "t": 220.834,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 221.255,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 221.486,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 221.53,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 222.188,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 222.471,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 223.396,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.138,
+   "cap": 2.0
+  },
+  {
+   "t": 223.578,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.06,
+   "cap": 2.0
+  },
+  {
+   "t": 224.523,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 224.661,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 225.986,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 226.799,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 227.042,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 227.949,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 228.1,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 228.124,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 228.174,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 228.674,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 229.393,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 229.405,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 229.511,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.135,
+   "cap": 2.0
+  },
+  {
+   "t": 230.372,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 230.561,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 230.674,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 230.975,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 231.216,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 231.269,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 231.316,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 231.409,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 231.672,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.06,
+   "cap": 2.0
+  },
+  {
+   "t": 232.023,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 232.436,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 232.647,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 232.739,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 233.033,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 233.178,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 233.403,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.128,
+   "cap": 2.0
+  },
+  {
+   "t": 234.864,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 234.887,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 235.081,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 235.524,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 235.609,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 235.746,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 236.121,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 236.364,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.045,
+   "cap": 2.0
+  },
+  {
+   "t": 236.817,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.038,
+   "cap": 2.0
+  },
+  {
+   "t": 237.069,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    1.12,
+    1.1,
+    1.19,
+    0.75,
+    1.04,
+    0.62,
+    1.14,
+    1.05,
+    0.99
+   ]
+  },
+  {
+   "t": 237.228,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 237.273,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.141,
+   "cap": 2.0
+  },
+  {
+   "t": 237.567,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 238.664,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.044,
+   "cap": 2.0
+  },
+  {
+   "t": 239.351,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 239.51,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.044,
+   "cap": 2.0
+  },
+  {
+   "t": 239.626,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 239.896,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 240.527,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.137,
+   "cap": 2.0
+  },
+  {
+   "t": 240.723,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 241.009,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 241.039,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 241.646,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.142,
+   "cap": 2.0
+  },
+  {
+   "t": 241.722,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 241.739,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 241.968,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 244.099,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 244.342,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 244.643,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.108,
+   "cap": 2.0
+  },
+  {
+   "t": 245.628,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 245.784,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 246.059,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.146,
+   "cap": 2.0
+  },
+  {
+   "t": 246.281,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.037,
+   "cap": 2.0
+  },
+  {
+   "t": 246.608,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.07,
+   "cap": 2.0
+  },
+  {
+   "t": 247.172,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 247.299,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 247.338,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.058,
+   "cap": 2.0
+  },
+  {
+   "t": 247.729,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.153,
+   "cap": 2.0
+  },
+  {
+   "t": 247.911,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 248.025,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 248.092,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 248.4,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.133,
+   "cap": 2.0
+  },
+  {
+   "t": 248.415,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 248.931,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 249.052,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 249.346,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 249.615,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 249.962,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.129,
+   "cap": 2.0
+  },
+  {
+   "t": 250.138,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 250.195,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 250.257,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 250.835,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 250.839,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 250.969,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 251.072,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 251.853,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 252.015,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.117,
+   "cap": 2.0
+  },
+  {
+   "t": 252.753,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 252.891,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    0.84,
+    0.89,
+    1.09,
+    0.51,
+    0.96,
+    0.77,
+    1.03,
+    0.76,
+    0.56
+   ]
+  },
+  {
+   "t": 253.075,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 253.09,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 253.854,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 253.975,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.124,
+   "cap": 2.0
+  },
+  {
+   "t": 254.971,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 255.136,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 255.83,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 256.355,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 256.424,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 256.538,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 256.7,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 256.723,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 256.817,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 256.928,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.133,
+   "cap": 2.0
+  },
+  {
+   "t": 257.067,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 257.475,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 257.521,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.147,
+   "cap": 2.0
+  },
+  {
+   "t": 258.124,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 258.551,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 259.611,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.124,
+   "cap": 2.0
+  },
+  {
+   "t": 259.697,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 259.744,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 260.039,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.154,
+   "cap": 2.0
+  },
+  {
+   "t": 260.133,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 260.177,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.149,
+   "cap": 2.0
+  },
+  {
+   "t": 260.438,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 260.795,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 260.919,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 261.553,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 261.916,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 262.147,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 262.17,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 262.59,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 262.762,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 263.421,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.029,
+   "cap": 2.0
+  },
+  {
+   "t": 263.529,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 263.673,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.05,
+   "cap": 2.0
+  },
+  {
+   "t": 264.032,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 264.176,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.148,
+   "cap": 2.0
+  },
+  {
+   "t": 264.243,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 264.659,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 264.672,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 264.832,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 264.956,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 265.238,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.142,
+   "cap": 2.0
+  },
+  {
+   "t": 265.336,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 265.336,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 265.835,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.147,
+   "cap": 2.0
+  },
+  {
+   "t": 266.147,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 266.24,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 267.06,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.07,
+   "cap": 2.0
+  },
+  {
+   "t": 267.09,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 267.678,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 267.71,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.029,
+   "cap": 2.0
+  },
+  {
+   "t": 268.102,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 268.693,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 269.092,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 269.331,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.125,
+   "cap": 2.0
+  },
+  {
+   "t": 269.346,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.127,
+   "cap": 2.0
+  },
+  {
+   "t": 269.892,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 270.23,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 270.326,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 270.401,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 270.45,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 270.542,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 270.739,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 271.459,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 271.735,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 272.211,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 272.577,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.04,
+   "cap": 2.0
+  },
+  {
+   "t": 273.17,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 273.284,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 273.394,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 273.797,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 274.008,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 274.069,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.183,
+   "cap": 2.0
+  },
+  {
+   "t": 274.532,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 274.541,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    1.16,
+    0.81,
+    0.51,
+    0.64,
+    0.44,
+    0.48,
+    0.75,
+    1.03,
+    0.77
+   ]
+  },
+  {
+   "t": 274.953,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 275.177,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 275.247,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.157,
+   "cap": 2.0
+  },
+  {
+   "t": 275.591,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 276.504,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 276.554,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 277.05,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 277.389,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.108,
+   "cap": 2.0
+  },
+  {
+   "t": 278.26,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 278.712,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.035,
+   "cap": 2.0
+  },
+  {
+   "t": 278.78,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 279.047,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 279.64,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.128,
+   "cap": 2.0
+  },
+  {
+   "t": 279.97,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 280.378,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 280.608,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 280.727,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 280.787,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 281.953,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 282.024,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 282.025,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 282.21,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.048,
+   "cap": 2.0
+  },
+  {
+   "t": 282.571,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.066,
+   "cap": 2.0
+  },
+  {
+   "t": 282.763,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 283.346,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 283.542,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 283.684,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 283.89,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 284.688,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.166,
+   "cap": 2.0
+  },
+  {
+   "t": 285.01,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 285.031,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 285.313,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 285.531,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 286.253,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 286.322,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 286.683,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 286.972,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.052,
+   "cap": 2.0
+  },
+  {
+   "t": 287.141,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 287.207,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 287.868,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 287.901,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 288.17,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.125,
+   "cap": 2.0
+  },
+  {
+   "t": 288.453,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.05,
+   "cap": 2.0
+  },
+  {
+   "t": 288.481,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 288.507,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 288.925,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 288.965,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 289.556,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 289.619,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.042,
+   "cap": 2.0
+  },
+  {
+   "t": 289.668,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.07,
+   "cap": 2.0
+  },
+  {
+   "t": 289.688,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 289.988,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 290.107,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.034,
+   "cap": 2.0
+  },
+  {
+   "t": 290.431,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 290.707,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 291.163,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 291.325,
+   "kind": "bg",
+   "app": "app11",
+   "phases": [
+    1.0,
+    1.0,
+    1.1,
+    0.69,
+    0.57,
+    0.68,
+    0.99,
+    0.93
+   ]
+  },
+  {
+   "t": 291.644,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 291.799,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 292.785,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.129,
+   "cap": 2.0
+  },
+  {
+   "t": 292.82,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 293.361,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 293.459,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.07,
+   "cap": 2.0
+  },
+  {
+   "t": 293.657,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 293.664,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 294.201,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 294.589,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 294.641,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.045,
+   "cap": 2.0
+  },
+  {
+   "t": 295.191,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 295.196,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 295.884,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 295.896,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 296.062,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 296.119,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.042,
+   "cap": 2.0
+  },
+  {
+   "t": 296.434,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.128,
+   "cap": 2.0
+  },
+  {
+   "t": 296.567,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 296.582,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 296.731,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 296.877,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 297.165,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 298.598,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 298.65,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 298.881,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 299.162,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.18,
+   "cap": 2.0
+  },
+  {
+   "t": 299.173,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 299.665,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 300.0,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.048,
+   "cap": 2.0
+  },
+  {
+   "t": 300.11,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.139,
+   "cap": 2.0
+  },
+  {
+   "t": 300.492,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.039,
+   "cap": 2.0
+  },
+  {
+   "t": 300.972,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.047,
+   "cap": 2.0
+  },
+  {
+   "t": 301.116,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 301.289,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 302.776,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 302.928,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 302.977,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 303.659,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 303.779,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 303.802,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 304.069,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.135,
+   "cap": 2.0
+  },
+  {
+   "t": 304.208,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 304.274,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 305.733,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 306.409,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 306.63,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 306.638,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 306.742,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 306.816,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 307.482,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 308.573,
+   "kind": "bg",
+   "app": "app11",
+   "phases": [
+    0.74,
+    0.55,
+    1.18,
+    0.57,
+    1.16
+   ]
+  },
+  {
+   "t": 308.582,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.136,
+   "cap": 2.0
+  },
+  {
+   "t": 308.609,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 308.658,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 308.915,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.047,
+   "cap": 2.0
+  },
+  {
+   "t": 308.995,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.038,
+   "cap": 2.0
+  },
+  {
+   "t": 309.456,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 309.593,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 309.771,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 309.999,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 310.098,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.158,
+   "cap": 2.0
+  },
+  {
+   "t": 310.375,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 310.394,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 310.426,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 310.478,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.136,
+   "cap": 2.0
+  },
+  {
+   "t": 310.661,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 310.957,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 311.091,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.056,
+   "cap": 2.0
+  },
+  {
+   "t": 311.19,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 311.314,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.038,
+   "cap": 2.0
+  },
+  {
+   "t": 312.577,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 313.52,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 313.523,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 313.673,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.047,
+   "cap": 2.0
+  },
+  {
+   "t": 313.759,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 313.807,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 314.04,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 314.191,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.155,
+   "cap": 2.0
+  },
+  {
+   "t": 314.256,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 314.266,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 314.359,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.047,
+   "cap": 2.0
+  },
+  {
+   "t": 314.5,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 314.705,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 315.146,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 315.491,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 315.768,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 316.606,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 316.703,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 316.893,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 317.236,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.138,
+   "cap": 2.0
+  },
+  {
+   "t": 318.959,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 319.622,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 319.725,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 319.86,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 320.598,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 320.8,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 321.514,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 322.019,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 322.086,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 322.094,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 323.315,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 323.759,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 323.821,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 324.656,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 325.368,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 325.892,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 325.905,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 325.942,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 327.504,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 327.727,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 327.803,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    1.05,
+    0.48,
+    0.62,
+    0.91,
+    0.79,
+    0.7,
+    0.86,
+    0.57
+   ]
+  },
+  {
+   "t": 327.913,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 328.36,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 328.4,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.023,
+   "cap": 2.0
+  },
+  {
+   "t": 328.543,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 329.685,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 329.75,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.066,
+   "cap": 2.0
+  },
+  {
+   "t": 329.774,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 330.045,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 330.049,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 330.314,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 331.66,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 331.787,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.06,
+   "cap": 2.0
+  },
+  {
+   "t": 332.991,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 333.042,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 333.044,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 333.359,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 333.45,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.133,
+   "cap": 2.0
+  },
+  {
+   "t": 333.961,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.128,
+   "cap": 2.0
+  },
+  {
+   "t": 333.978,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 334.243,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.129,
+   "cap": 2.0
+  },
+  {
+   "t": 335.431,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 335.669,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.031,
+   "cap": 2.0
+  },
+  {
+   "t": 337.418,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.056,
+   "cap": 2.0
+  },
+  {
+   "t": 337.577,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 337.744,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.056,
+   "cap": 2.0
+  },
+  {
+   "t": 337.873,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 338.134,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 338.932,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 339.359,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 339.41,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 339.661,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.036,
+   "cap": 2.0
+  },
+  {
+   "t": 339.751,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 340.327,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 341.075,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.047,
+   "cap": 2.0
+  },
+  {
+   "t": 341.089,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.117,
+   "cap": 2.0
+  },
+  {
+   "t": 341.133,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.042,
+   "cap": 2.0
+  },
+  {
+   "t": 341.23,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.056,
+   "cap": 2.0
+  },
+  {
+   "t": 341.475,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 341.506,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.136,
+   "cap": 2.0
+  },
+  {
+   "t": 341.705,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 342.239,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.117,
+   "cap": 2.0
+  },
+  {
+   "t": 342.391,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.127,
+   "cap": 2.0
+  },
+  {
+   "t": 342.481,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 342.487,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 342.769,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 342.876,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.133,
+   "cap": 2.0
+  },
+  {
+   "t": 342.968,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 343.621,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 343.805,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 343.819,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.07,
+   "cap": 2.0
+  },
+  {
+   "t": 343.972,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 344.32,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 344.465,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.03,
+   "cap": 2.0
+  },
+  {
+   "t": 344.536,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.058,
+   "cap": 2.0
+  },
+  {
+   "t": 344.951,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 344.975,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 345.134,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.025,
+   "cap": 2.0
+  },
+  {
+   "t": 345.302,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    0.6,
+    1.06,
+    0.84,
+    0.88,
+    0.9,
+    0.5
+   ]
+  },
+  {
+   "t": 345.606,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 345.905,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.034,
+   "cap": 2.0
+  },
+  {
+   "t": 346.084,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 346.821,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 347.401,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 347.851,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.134,
+   "cap": 2.0
+  },
+  {
+   "t": 348.12,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 348.61,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 349.176,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 349.207,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 349.588,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 349.808,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 350.1,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 350.666,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 350.909,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 352.403,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 352.501,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 352.772,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 352.893,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 353.433,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 353.45,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 353.606,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.05,
+   "cap": 2.0
+  },
+  {
+   "t": 353.758,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 353.833,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 353.958,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 354.134,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 354.664,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 355.077,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 355.987,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 356.689,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 356.706,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 356.73,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 357.005,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.151,
+   "cap": 2.0
+  },
+  {
+   "t": 357.235,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 357.314,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 357.366,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 357.4,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 358.404,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 359.192,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 359.248,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 359.851,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 359.939,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 359.995,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.125,
+   "cap": 2.0
+  },
+  {
+   "t": 360.125,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 361.431,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.134,
+   "cap": 2.0
+  },
+  {
+   "t": 361.442,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 361.705,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 361.913,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 361.954,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 361.997,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.161,
+   "cap": 2.0
+  },
+  {
+   "t": 362.246,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 362.389,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.021,
+   "cap": 2.0
+  },
+  {
+   "t": 362.422,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 363.087,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 363.137,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 363.882,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 363.893,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.158,
+   "cap": 2.0
+  },
+  {
+   "t": 365.034,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.131,
+   "cap": 2.0
+  },
+  {
+   "t": 365.051,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 365.25,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 365.52,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    1.03,
+    0.94,
+    1.05,
+    0.75
+   ]
+  },
+  {
+   "t": 365.766,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 365.79,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 366.307,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 366.514,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 366.861,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 367.148,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 367.208,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 368.154,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 368.372,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.039,
+   "cap": 2.0
+  },
+  {
+   "t": 368.405,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 368.661,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 368.872,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 369.024,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 369.196,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 369.88,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 370.618,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 371.14,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 371.529,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 371.631,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 371.798,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 371.827,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.151,
+   "cap": 2.0
+  },
+  {
+   "t": 371.916,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 371.937,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.044,
+   "cap": 2.0
+  },
+  {
+   "t": 372.242,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 372.635,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 372.774,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.024,
+   "cap": 2.0
+  },
+  {
+   "t": 372.778,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 372.955,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 373.396,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 373.45,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 373.533,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 374.776,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 375.005,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.057,
+   "cap": 2.0
+  },
+  {
+   "t": 375.801,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 376.128,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 376.643,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 376.702,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.063,
+   "cap": 2.0
+  },
+  {
+   "t": 377.074,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.127,
+   "cap": 2.0
+  },
+  {
+   "t": 377.997,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 378.452,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 378.642,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.052,
+   "cap": 2.0
+  },
+  {
+   "t": 379.154,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 379.407,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.163,
+   "cap": 2.0
+  },
+  {
+   "t": 379.448,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 380.055,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 380.129,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 380.925,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.125,
+   "cap": 2.0
+  },
+  {
+   "t": 381.338,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 381.721,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.038,
+   "cap": 2.0
+  },
+  {
+   "t": 382.303,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.127,
+   "cap": 2.0
+  },
+  {
+   "t": 382.906,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 383.207,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 383.431,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 383.47,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 383.674,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 383.754,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 383.869,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 383.975,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 384.523,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 384.906,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 384.906,
+   "kind": "bg",
+   "app": "app06",
+   "phases": [
+    1.08,
+    0.52,
+    0.54,
+    1.12,
+    0.65
+   ]
+  },
+  {
+   "t": 385.012,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 385.162,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 385.91,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 386.14,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 386.21,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 386.269,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 387.236,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 387.789,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 388.057,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 388.297,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.147,
+   "cap": 2.0
+  },
+  {
+   "t": 388.663,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 388.989,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.117,
+   "cap": 2.0
+  },
+  {
+   "t": 389.35,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 389.507,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 389.737,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.031,
+   "cap": 2.0
+  },
+  {
+   "t": 390.983,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 391.255,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 391.718,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 391.73,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.04,
+   "cap": 2.0
+  },
+  {
+   "t": 391.779,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 392.074,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 392.09,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 392.2,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.047,
+   "cap": 2.0
+  },
+  {
+   "t": 392.315,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 392.664,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 393.04,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.136,
+   "cap": 2.0
+  },
+  {
+   "t": 393.431,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 393.49,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 393.632,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.043,
+   "cap": 2.0
+  },
+  {
+   "t": 393.874,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 393.937,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 393.955,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.032,
+   "cap": 2.0
+  },
+  {
+   "t": 395.046,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.143,
+   "cap": 2.0
+  },
+  {
+   "t": 395.169,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 395.362,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 395.462,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.032,
+   "cap": 2.0
+  },
+  {
+   "t": 395.566,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.141,
+   "cap": 2.0
+  },
+  {
+   "t": 396.364,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 396.866,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 396.921,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.052,
+   "cap": 2.0
+  },
+  {
+   "t": 397.292,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 397.399,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 397.512,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 397.613,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.144,
+   "cap": 2.0
+  },
+  {
+   "t": 397.891,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 398.829,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 399.094,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 399.472,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 399.594,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 400.734,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 400.901,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.042,
+   "cap": 2.0
+  },
+  {
+   "t": 401.353,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.048,
+   "cap": 2.0
+  },
+  {
+   "t": 401.497,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.124,
+   "cap": 2.0
+  },
+  {
+   "t": 402.181,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.046,
+   "cap": 2.0
+  },
+  {
+   "t": 402.954,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 403.091,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.06,
+   "cap": 2.0
+  },
+  {
+   "t": 403.728,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.108,
+   "cap": 2.0
+  },
+  {
+   "t": 404.016,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 404.062,
+   "kind": "bg",
+   "app": "app11",
+   "phases": [
+    0.52,
+    0.55,
+    0.86,
+    0.55,
+    0.78,
+    0.83
+   ]
+  },
+  {
+   "t": 404.637,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 405.244,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.066,
+   "cap": 2.0
+  },
+  {
+   "t": 405.476,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.046,
+   "cap": 2.0
+  },
+  {
+   "t": 406.239,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 406.942,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 407.348,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 407.371,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 407.951,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 407.984,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 409.211,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.06,
+   "cap": 2.0
+  },
+  {
+   "t": 409.236,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 409.367,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 409.474,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 409.671,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 410.257,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 410.341,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 410.621,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 411.147,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 411.404,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.044,
+   "cap": 2.0
+  },
+  {
+   "t": 411.906,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 411.927,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 412.357,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 412.653,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 413.328,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 413.461,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 413.485,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 413.868,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 414.07,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 414.181,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 414.625,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 415.03,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 415.133,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.066,
+   "cap": 2.0
+  },
+  {
+   "t": 415.592,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 416.434,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 416.511,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 417.175,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 417.321,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 417.654,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 417.719,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 418.483,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 418.52,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 419.021,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.156,
+   "cap": 2.0
+  },
+  {
+   "t": 419.549,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 420.124,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 420.361,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 420.457,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 421.426,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 421.579,
+   "kind": "bg",
+   "app": "app11",
+   "phases": [
+    0.41,
+    1.14,
+    0.56,
+    0.43
+   ]
+  },
+  {
+   "t": 421.617,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 422.231,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 422.235,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 422.239,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 422.753,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.151,
+   "cap": 2.0
+  },
+  {
+   "t": 423.007,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 423.137,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 423.477,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 423.57,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 423.869,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 423.943,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 424.352,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 424.375,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 424.546,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 424.963,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.063,
+   "cap": 2.0
+  },
+  {
+   "t": 425.175,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 425.975,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 427.418,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 427.584,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 428.035,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.052,
+   "cap": 2.0
+  },
+  {
+   "t": 428.068,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 428.085,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 428.974,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.057,
+   "cap": 2.0
+  },
+  {
+   "t": 429.314,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.029,
+   "cap": 2.0
+  },
+  {
+   "t": 429.415,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.14,
+   "cap": 2.0
+  },
+  {
+   "t": 429.452,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 429.865,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 430.104,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 430.619,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 431.255,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 431.829,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 432.365,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 432.383,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 432.386,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 432.394,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 432.437,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 432.515,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.153,
+   "cap": 2.0
+  },
+  {
+   "t": 432.778,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.143,
+   "cap": 2.0
+  },
+  {
+   "t": 432.811,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.124,
+   "cap": 2.0
+  },
+  {
+   "t": 432.846,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.043,
+   "cap": 2.0
+  },
+  {
+   "t": 432.967,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 434.248,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 434.25,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.125,
+   "cap": 2.0
+  },
+  {
+   "t": 434.554,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 434.757,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.057,
+   "cap": 2.0
+  },
+  {
+   "t": 435.584,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 436.115,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 436.125,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 436.758,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 437.711,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 438.12,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 438.251,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 438.446,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 438.924,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.033,
+   "cap": 2.0
+  },
+  {
+   "t": 440.645,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 440.822,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 440.91,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 441.4,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 441.719,
+   "kind": "bg",
+   "app": "app00",
+   "phases": [
+    0.75,
+    1.08,
+    1.19,
+    0.9,
+    0.88,
+    1.15,
+    0.54,
+    0.68
+   ]
+  },
+  {
+   "t": 442.135,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 442.717,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 443.046,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 443.104,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 443.454,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 444.271,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 445.413,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 446.203,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 446.303,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 446.495,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 446.886,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 446.985,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 447.377,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 447.721,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.167,
+   "cap": 2.0
+  },
+  {
+   "t": 448.077,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 448.099,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.066,
+   "cap": 2.0
+  },
+  {
+   "t": 448.103,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 448.33,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 448.718,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 448.753,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 448.929,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.044,
+   "cap": 2.0
+  },
+  {
+   "t": 448.962,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 449.101,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.145,
+   "cap": 2.0
+  },
+  {
+   "t": 449.187,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 449.728,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 449.798,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 449.856,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.052,
+   "cap": 2.0
+  },
+  {
+   "t": 449.922,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 449.956,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.058,
+   "cap": 2.0
+  },
+  {
+   "t": 450.237,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 450.26,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 451.359,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 451.787,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 451.939,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 451.978,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 452.138,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.066,
+   "cap": 2.0
+  },
+  {
+   "t": 452.222,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 452.374,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 452.587,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 453.19,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 453.2,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 453.615,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 453.656,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 453.85,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 453.873,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.021,
+   "cap": 2.0
+  },
+  {
+   "t": 454.143,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 454.227,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.034,
+   "cap": 2.0
+  },
+  {
+   "t": 455.321,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 455.36,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 455.422,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 455.502,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 455.708,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.158,
+   "cap": 2.0
+  },
+  {
+   "t": 455.733,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 456.096,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 456.138,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 456.142,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 456.383,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.042,
+   "cap": 2.0
+  },
+  {
+   "t": 456.554,
+   "kind": "bg",
+   "app": "app03",
+   "phases": [
+    0.53,
+    0.65,
+    0.6,
+    1.05,
+    1.04,
+    0.45,
+    0.86,
+    1.12,
+    0.56
+   ]
+  },
+  {
+   "t": 456.64,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 456.87,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 457.413,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 457.862,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.046,
+   "cap": 2.0
+  },
+  {
+   "t": 457.929,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.138,
+   "cap": 2.0
+  },
+  {
+   "t": 458.233,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.108,
+   "cap": 2.0
+  },
+  {
+   "t": 458.245,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 458.296,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 459.23,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.05,
+   "cap": 2.0
+  },
+  {
+   "t": 459.609,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 459.825,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 460.813,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 460.894,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 460.969,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 462.052,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 462.227,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 462.383,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 462.97,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 463.171,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 463.586,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 464.661,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 464.71,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.035,
+   "cap": 2.0
+  },
+  {
+   "t": 464.73,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 464.791,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.061,
+   "cap": 2.0
+  },
+  {
+   "t": 465.522,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 466.178,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 466.352,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.161,
+   "cap": 2.0
+  },
+  {
+   "t": 467.173,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 467.287,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 467.968,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.033,
+   "cap": 2.0
+  },
+  {
+   "t": 468.516,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 468.756,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 469.05,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.134,
+   "cap": 2.0
+  },
+  {
+   "t": 469.814,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 470.573,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 470.64,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 470.792,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 471.169,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 471.382,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.048,
+   "cap": 2.0
+  },
+  {
+   "t": 471.918,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.045,
+   "cap": 2.0
+  },
+  {
+   "t": 472.2,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    0.61,
+    0.55,
+    0.4,
+    1.13
+   ]
+  },
+  {
+   "t": 472.329,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 472.395,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 472.583,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 472.661,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.153,
+   "cap": 2.0
+  },
+  {
+   "t": 472.749,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 472.897,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 472.981,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 473.084,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 473.266,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 473.557,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 473.964,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 474.028,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.135,
+   "cap": 2.0
+  },
+  {
+   "t": 474.087,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 475.181,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 475.516,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 476.647,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 476.745,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 477.052,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 477.125,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 477.38,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 477.382,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 477.779,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 478.193,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 478.199,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.163,
+   "cap": 2.0
+  },
+  {
+   "t": 478.253,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.058,
+   "cap": 2.0
+  },
+  {
+   "t": 478.499,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.06,
+   "cap": 2.0
+  },
+  {
+   "t": 478.599,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 478.628,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.125,
+   "cap": 2.0
+  },
+  {
+   "t": 479.026,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 479.549,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 479.618,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 479.892,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 480.054,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.128,
+   "cap": 2.0
+  },
+  {
+   "t": 480.141,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 480.435,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 480.845,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 480.878,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 481.155,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 481.193,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.127,
+   "cap": 2.0
+  },
+  {
+   "t": 481.285,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.057,
+   "cap": 2.0
+  },
+  {
+   "t": 481.715,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 482.145,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 482.536,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.131,
+   "cap": 2.0
+  },
+  {
+   "t": 483.31,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 483.411,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.131,
+   "cap": 2.0
+  },
+  {
+   "t": 483.496,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 484.559,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.048,
+   "cap": 2.0
+  },
+  {
+   "t": 484.682,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 484.995,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 485.012,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 485.711,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.147,
+   "cap": 2.0
+  },
+  {
+   "t": 485.785,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.054,
+   "cap": 2.0
+  },
+  {
+   "t": 485.935,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 486.186,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 486.349,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 486.446,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 486.662,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 487.153,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.025,
+   "cap": 2.0
+  },
+  {
+   "t": 487.986,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    0.73,
+    1.0,
+    1.09,
+    0.49,
+    1.0,
+    0.76,
+    0.79,
+    0.42,
+    0.58
+   ]
+  },
+  {
+   "t": 488.058,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 488.095,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 488.108,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 488.909,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 489.028,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 489.491,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 489.658,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 490.762,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 490.81,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.14,
+   "cap": 2.0
+  },
+  {
+   "t": 490.835,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.034,
+   "cap": 2.0
+  },
+  {
+   "t": 490.896,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 491.379,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 491.472,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 491.513,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 492.295,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.027,
+   "cap": 2.0
+  },
+  {
+   "t": 493.339,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 493.759,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 493.805,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 494.365,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 494.46,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 494.514,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.108,
+   "cap": 2.0
+  },
+  {
+   "t": 494.643,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 494.712,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.063,
+   "cap": 2.0
+  },
+  {
+   "t": 495.287,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 495.767,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 496.533,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.063,
+   "cap": 2.0
+  },
+  {
+   "t": 497.102,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.142,
+   "cap": 2.0
+  },
+  {
+   "t": 497.254,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 497.293,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.113,
+   "cap": 2.0
+  },
+  {
+   "t": 498.094,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 498.564,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.043,
+   "cap": 2.0
+  },
+  {
+   "t": 499.404,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.138,
+   "cap": 2.0
+  },
+  {
+   "t": 499.872,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 499.97,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.048,
+   "cap": 2.0
+  },
+  {
+   "t": 500.017,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.129,
+   "cap": 2.0
+  },
+  {
+   "t": 500.154,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.057,
+   "cap": 2.0
+  },
+  {
+   "t": 500.782,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.138,
+   "cap": 2.0
+  },
+  {
+   "t": 500.832,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 501.184,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.045,
+   "cap": 2.0
+  },
+  {
+   "t": 501.865,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.064,
+   "cap": 2.0
+  },
+  {
+   "t": 502.374,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 503.053,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 503.089,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 503.097,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 503.121,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 503.195,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.046,
+   "cap": 2.0
+  },
+  {
+   "t": 504.221,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 504.555,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.027,
+   "cap": 2.0
+  },
+  {
+   "t": 504.791,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    0.73,
+    1.14,
+    0.71,
+    0.65,
+    0.46,
+    1.16,
+    0.81
+   ]
+  },
+  {
+   "t": 504.996,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 505.686,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 506.275,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 506.496,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 506.574,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.06,
+   "cap": 2.0
+  },
+  {
+   "t": 506.724,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 507.543,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 507.841,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 507.873,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 508.446,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 508.901,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 508.983,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 509.143,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 510.028,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 510.468,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.115,
+   "cap": 2.0
+  },
+  {
+   "t": 510.731,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 511.778,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 512.052,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.117,
+   "cap": 2.0
+  },
+  {
+   "t": 512.319,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.15,
+   "cap": 2.0
+  },
+  {
+   "t": 512.996,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.108,
+   "cap": 2.0
+  },
+  {
+   "t": 513.003,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 513.767,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.124,
+   "cap": 2.0
+  },
+  {
+   "t": 514.666,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 514.717,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 515.025,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.06,
+   "cap": 2.0
+  },
+  {
+   "t": 515.132,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.056,
+   "cap": 2.0
+  },
+  {
+   "t": 515.165,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 515.303,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 515.402,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 515.466,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 515.76,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 516.221,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 516.828,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 516.846,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 516.87,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 517.247,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.049,
+   "cap": 2.0
+  },
+  {
+   "t": 519.26,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 519.745,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 519.921,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 520.041,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 520.113,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 520.347,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.058,
+   "cap": 2.0
+  },
+  {
+   "t": 521.551,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 522.317,
+   "kind": "bg",
+   "app": "app11",
+   "phases": [
+    1.06,
+    0.78,
+    0.54,
+    0.73,
+    1.11,
+    0.73,
+    0.93,
+    0.85
+   ]
+  },
+  {
+   "t": 522.516,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 522.568,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.128,
+   "cap": 2.0
+  },
+  {
+   "t": 522.594,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 522.739,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.084,
+   "cap": 2.0
+  },
+  {
+   "t": 522.884,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 523.55,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 523.552,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 523.883,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 524.055,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 524.417,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 525.411,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 525.933,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.134,
+   "cap": 2.0
+  },
+  {
+   "t": 526.31,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 526.481,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 526.522,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 526.652,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 526.881,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 527.134,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.073,
+   "cap": 2.0
+  },
+  {
+   "t": 527.473,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 527.787,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 527.887,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 528.701,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.108,
+   "cap": 2.0
+  },
+  {
+   "t": 528.809,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 529.199,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 529.27,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 529.357,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 529.459,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 530.438,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.025,
+   "cap": 2.0
+  },
+  {
+   "t": 531.288,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 531.359,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 532.011,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.141,
+   "cap": 2.0
+  },
+  {
+   "t": 532.478,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.124,
+   "cap": 2.0
+  },
+  {
+   "t": 533.733,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 533.74,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 534.071,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 534.385,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 535.549,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 535.714,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 535.802,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.137,
+   "cap": 2.0
+  },
+  {
+   "t": 535.866,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 535.921,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 536.173,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 536.185,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 536.385,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.052,
+   "cap": 2.0
+  },
+  {
+   "t": 536.691,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.033,
+   "cap": 2.0
+  },
+  {
+   "t": 537.345,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.134,
+   "cap": 2.0
+  },
+  {
+   "t": 537.619,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 538.01,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 538.55,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 539.084,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 539.453,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 540.008,
+   "kind": "bg",
+   "app": "app00",
+   "phases": [
+    1.2,
+    0.81,
+    0.49,
+    0.95,
+    1.12
+   ]
+  },
+  {
+   "t": 540.525,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.06,
+   "cap": 2.0
+  },
+  {
+   "t": 541.406,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 541.511,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.117,
+   "cap": 2.0
+  },
+  {
+   "t": 542.035,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.13,
+   "cap": 2.0
+  },
+  {
+   "t": 542.423,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 542.895,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.076,
+   "cap": 2.0
+  },
+  {
+   "t": 543.545,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.079,
+   "cap": 2.0
+  },
+  {
+   "t": 543.652,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.15,
+   "cap": 2.0
+  },
+  {
+   "t": 544.124,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.124,
+   "cap": 2.0
+  },
+  {
+   "t": 544.601,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 544.787,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.068,
+   "cap": 2.0
+  },
+  {
+   "t": 544.817,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 544.857,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 545.052,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 545.4,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.139,
+   "cap": 2.0
+  },
+  {
+   "t": 545.627,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 545.736,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.133,
+   "cap": 2.0
+  },
+  {
+   "t": 546.578,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.122,
+   "cap": 2.0
+  },
+  {
+   "t": 546.86,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 547.334,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 548.333,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 548.375,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.118,
+   "cap": 2.0
+  },
+  {
+   "t": 548.393,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 548.653,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 548.81,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.121,
+   "cap": 2.0
+  },
+  {
+   "t": 549.372,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 550.008,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.092,
+   "cap": 2.0
+  },
+  {
+   "t": 550.02,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.043,
+   "cap": 2.0
+  },
+  {
+   "t": 550.455,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.099,
+   "cap": 2.0
+  },
+  {
+   "t": 551.355,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 551.398,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 551.629,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.126,
+   "cap": 2.0
+  },
+  {
+   "t": 551.843,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.149,
+   "cap": 2.0
+  },
+  {
+   "t": 551.939,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 552.255,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.154,
+   "cap": 2.0
+  },
+  {
+   "t": 552.747,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.032,
+   "cap": 2.0
+  },
+  {
+   "t": 552.942,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 553.759,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 553.847,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.045,
+   "cap": 2.0
+  },
+  {
+   "t": 554.424,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 554.808,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 554.981,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 555.207,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 555.36,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.093,
+   "cap": 2.0
+  },
+  {
+   "t": 555.419,
+   "kind": "fg",
+   "app": "app07",
+   "service": 0.05,
+   "cap": 2.0
+  },
+  {
+   "t": 555.572,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.106,
+   "cap": 2.0
+  },
+  {
+   "t": 555.863,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 556.025,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 556.101,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 556.213,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.023,
+   "cap": 2.0
+  },
+  {
+   "t": 556.598,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.062,
+   "cap": 2.0
+  },
+  {
+   "t": 557.455,
+   "kind": "bg",
+   "app": "app01",
+   "phases": [
+    0.9,
+    0.91,
+    1.07,
+    0.78,
+    0.5,
+    0.64
+   ]
+  },
+  {
+   "t": 557.593,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.032,
+   "cap": 2.0
+  },
+  {
+   "t": 557.962,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 558.272,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 559.474,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.086,
+   "cap": 2.0
+  },
+  {
+   "t": 559.478,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.1,
+   "cap": 2.0
+  },
+  {
+   "t": 559.52,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.124,
+   "cap": 2.0
+  },
+  {
+   "t": 559.888,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.174,
+   "cap": 2.0
+  },
+  {
+   "t": 560.266,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.048,
+   "cap": 2.0
+  },
+  {
+   "t": 560.267,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 560.392,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.125,
+   "cap": 2.0
+  },
+  {
+   "t": 560.395,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 560.975,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 561.05,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 561.947,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 562.655,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 562.828,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.16,
+   "cap": 2.0
+  },
+  {
+   "t": 562.851,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 563.308,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 563.362,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 565.063,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.027,
+   "cap": 2.0
+  },
+  {
+   "t": 565.389,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 565.656,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.131,
+   "cap": 2.0
+  },
+  {
+   "t": 566.424,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 566.478,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 567.016,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 567.29,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 567.551,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.119,
+   "cap": 2.0
+  },
+  {
+   "t": 567.641,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.101,
+   "cap": 2.0
+  },
+  {
+   "t": 567.734,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 567.95,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 568.086,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 568.686,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.134,
+   "cap": 2.0
+  },
+  {
+   "t": 568.919,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 568.943,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 569.078,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 569.201,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 570.12,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.104,
+   "cap": 2.0
+  },
+  {
+   "t": 570.251,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.111,
+   "cap": 2.0
+  },
+  {
+   "t": 570.659,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 570.703,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.098,
+   "cap": 2.0
+  },
+  {
+   "t": 571.051,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 571.286,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 571.322,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.083,
+   "cap": 2.0
+  },
+  {
+   "t": 571.384,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.055,
+   "cap": 2.0
+  },
+  {
+   "t": 571.573,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.144,
+   "cap": 2.0
+  },
+  {
+   "t": 571.574,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.125,
+   "cap": 2.0
+  },
+  {
+   "t": 571.744,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.129,
+   "cap": 2.0
+  },
+  {
+   "t": 573.441,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 573.544,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.095,
+   "cap": 2.0
+  },
+  {
+   "t": 573.933,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.12,
+   "cap": 2.0
+  },
+  {
+   "t": 573.989,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.02,
+   "cap": 2.0
+  },
+  {
+   "t": 574.831,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.066,
+   "cap": 2.0
+  },
+  {
+   "t": 575.064,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 575.292,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.132,
+   "cap": 2.0
+  },
+  {
+   "t": 575.407,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 575.458,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.059,
+   "cap": 2.0
+  },
+  {
+   "t": 575.503,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.077,
+   "cap": 2.0
+  },
+  {
+   "t": 576.75,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 577.157,
+   "kind": "bg",
+   "app": "app02",
+   "phases": [
+    0.51,
+    0.71,
+    0.4,
+    0.64,
+    0.71
+   ]
+  },
+  {
+   "t": 577.169,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 577.187,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 577.615,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.08,
+   "cap": 2.0
+  },
+  {
+   "t": 578.03,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.063,
+   "cap": 2.0
+  },
+  {
+   "t": 579.305,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 579.737,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.09,
+   "cap": 2.0
+  },
+  {
+   "t": 580.074,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.123,
+   "cap": 2.0
+  },
+  {
+   "t": 580.115,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.056,
+   "cap": 2.0
+  },
+  {
+   "t": 580.486,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.117,
+   "cap": 2.0
+  },
+  {
+   "t": 581.178,
+   "kind": "fg",
+   "app": "app10",
+   "service": 0.097,
+   "cap": 2.0
+  },
+  {
+   "t": 581.306,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 581.602,
+   "kind": "fg",
+   "app": "app08",
+   "service": 0.031,
+   "cap": 2.0
+  },
+  {
+   "t": 581.946,
+   "kind": "fg",
+   "app": "app06",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 582.19,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.082,
+   "cap": 2.0
+  },
+  {
+   "t": 582.327,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.05,
+   "cap": 2.0
+  },
+  {
+   "t": 582.411,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.087,
+   "cap": 2.0
+  },
+  {
+   "t": 582.644,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.051,
+   "cap": 2.0
+  },
+  {
+   "t": 582.713,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 582.82,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 583.063,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.04,
+   "cap": 2.0
+  },
+  {
+   "t": 583.929,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 584.1,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.108,
+   "cap": 2.0
+  },
+  {
+   "t": 584.669,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.088,
+   "cap": 2.0
+  },
+  {
+   "t": 584.87,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.069,
+   "cap": 2.0
+  },
+  {
+   "t": 584.992,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.091,
+   "cap": 2.0
+  },
+  {
+   "t": 585.069,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.041,
+   "cap": 2.0
+  },
+  {
+   "t": 585.581,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 585.975,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.052,
+   "cap": 2.0
+  },
+  {
+   "t": 585.996,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.165,
+   "cap": 2.0
+  },
+  {
+   "t": 586.244,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.105,
+   "cap": 2.0
+  },
+  {
+   "t": 587.376,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.094,
+   "cap": 2.0
+  },
+  {
+   "t": 587.414,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.117,
+   "cap": 2.0
+  },
+  {
+   "t": 587.86,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.074,
+   "cap": 2.0
+  },
+  {
+   "t": 588.082,
+   "kind": "fg",
+   "app": "app09",
+   "service": 0.107,
+   "cap": 2.0
+  },
+  {
+   "t": 588.835,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.112,
+   "cap": 2.0
+  },
+  {
+   "t": 589.017,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.066,
+   "cap": 2.0
+  },
+  {
+   "t": 590.236,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.103,
+   "cap": 2.0
+  },
+  {
+   "t": 591.087,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.11,
+   "cap": 2.0
+  },
+  {
+   "t": 591.221,
+   "kind": "fg",
+   "app": "app04",
+   "service": 0.114,
+   "cap": 2.0
+  },
+  {
+   "t": 591.292,
+   "kind": "fg",
+   "app": "app02",
+   "service": 0.07,
+   "cap": 2.0
+  },
+  {
+   "t": 591.449,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.116,
+   "cap": 2.0
+  },
+  {
+   "t": 591.618,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.071,
+   "cap": 2.0
+  },
+  {
+   "t": 591.716,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.067,
+   "cap": 2.0
+  },
+  {
+   "t": 591.72,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 592.197,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.072,
+   "cap": 2.0
+  },
+  {
+   "t": 592.267,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.052,
+   "cap": 2.0
+  },
+  {
+   "t": 592.641,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.085,
+   "cap": 2.0
+  },
+  {
+   "t": 593.285,
+   "kind": "fg",
+   "app": "app05",
+   "service": 0.109,
+   "cap": 2.0
+  },
+  {
+   "t": 593.374,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.066,
+   "cap": 2.0
+  },
+  {
+   "t": 593.386,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.078,
+   "cap": 2.0
+  },
+  {
+   "t": 593.731,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 593.81,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.089,
+   "cap": 2.0
+  },
+  {
+   "t": 593.99,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.102,
+   "cap": 2.0
+  },
+  {
+   "t": 595.422,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.081,
+   "cap": 2.0
+  },
+  {
+   "t": 596.07,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.065,
+   "cap": 2.0
+  },
+  {
+   "t": 596.083,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.075,
+   "cap": 2.0
+  },
+  {
+   "t": 596.637,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.096,
+   "cap": 2.0
+  },
+  {
+   "t": 596.918,
+   "kind": "bg",
+   "app": "app11",
+   "phases": [
+    0.67,
+    0.5,
+    0.94,
+    0.63,
+    1.03
+   ]
+  },
+  {
+   "t": 598.085,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.056,
+   "cap": 2.0
+  },
+  {
+   "t": 598.244,
+   "kind": "fg",
+   "app": "app01",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 598.86,
+   "kind": "fg",
+   "app": "app00",
+   "service": 0.053,
+   "cap": 2.0
+  },
+  {
+   "t": 599.023,
+   "kind": "fg",
+   "app": "app03",
+   "service": 0.108,
+   "cap": 2.0
+  },
+  {
+   "t": 599.489,
+   "kind": "fg",
+   "app": "app11",
+   "service": 0.104,
+   "cap": 2.0
+  }
+ ]
+}
